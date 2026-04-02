@@ -22,6 +22,7 @@
             <li><a href="#seccion-formularios">Formularios</a></li>
             <li><a href="#seccion-multimedia">Multimedia</a></li>
             <li><a href="#seccion-horarios">Horarios de Clase</a></li>
+            <li><a href="#seccion-registro">Formulario de Registro</a></li>
             <li><a href="#seccion-final">Final</a></li>
         </ul>
     </nav>
@@ -205,66 +206,111 @@
         </section>
 
         <section id="seccion-horarios">
-        <h2>Horario semanal de clases</h2>
-        <table border="1" cellpadding="8">
-            <thead>
-            <tr>
-                <th>Horario</th>
-                <th>Lunes</th>
-                <th>Martes</th>
-                <th>Miércoles</th>
-                <th>Jueves</th>
-                <th>Viernes</th>
-            </tr>
-            </thead>
-            <tbody>
-            <tr>
-                <td>18:30 - 19:10</td>
-                <td>Ingeniería de Software</td>
-                <td>Desarrollo de Sistemas Web (Backend)</td>
-                <td>Ingeniería de Software</td>
-                <td>Des. de implementación de sist. en la nube</td>
-                <td>Desarrollo de Sistemas Web (Frontend)</td>
-            </tr>
-            <tr>
-                <td>19:10 - 19:50</td>
-                <td>Ingeniería de Software</td>
-                <td>Desarrollo de Sistemas Web (Backend)</td>
-                <td>Ingeniería de Software</td>
-                <td>Des. de implementación de sist. en la nube</td>
-                <td>Desarrollo de Sistemas Web (Frontend)</td>
-            </tr>
-            <tr>
-                <td>19:50 - 20:30</td>
-                <td>Ingeniería de Software</td>
-                <td>Desarrollo de Sistemas Web (Backend)</td>
-                <td>Ingeniería de Software</td>
-                <td>Des. de implementación de sist. en la nube</td>
-                <td>Desarrollo de Sistemas Web (Frontend)</td>
-            </tr>
-            <tr>
-                <td>20:30 - 21:10</td>
-                <td>Ingeniería de Software</td>
-                <td>Desarrollo de Sistemas Web (Backend)</td>
-                <td colspan="2">Des. de implementación de sist. en la nube</td>
-                <td>Desarrollo de Sistemas Web (Backend)</td>
-            </tr>
-            <tr>
-                <td>21:10 - 21:50</td>
-                <td>Ingeniería de Software</td>
-                <td>Desarrollo de Sistemas Web (Backend)</td>
-                <td colspan="2">Des. de implementación de sist. en la nube</td>
-                <td>Desarrollo de Sistemas Web (Backend)</td>
-            </tr>
-            <tr>
-                <td>21:50 - 22:30</td>
-                <td>Ingeniería de Software</td>
-                <td>Desarrollo de Sistemas Web (Backend)</td>
-                <td colspan="2">Des. de implementación de sist. en la nube</td>
-                <td>Desarrollo de Sistemas Web (Backend)</td>
-            </tr>
-            </tbody>
-        </table>
+            <h2>Horario semanal de clases</h2>
+            <table border="1" cellpadding="8">
+                <thead>
+                <tr>
+                    <th>Horario</th>
+                    <th>Lunes</th>
+                    <th>Martes</th>
+                    <th>Miércoles</th>
+                    <th>Jueves</th>
+                    <th>Viernes</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>18:30 - 19:10</td>
+                    <td>Ingeniería de Software</td>
+                    <td>Desarrollo de Sistemas Web (Backend)</td>
+                    <td>Ingeniería de Software</td>
+                    <td>Des. de implementación de sist. en la nube</td>
+                    <td>Desarrollo de Sistemas Web (Frontend)</td>
+                </tr>
+                <tr>
+                    <td>19:10 - 19:50</td>
+                    <td>Ingeniería de Software</td>
+                    <td>Desarrollo de Sistemas Web (Backend)</td>
+                    <td>Ingeniería de Software</td>
+                    <td>Des. de implementación de sist. en la nube</td>
+                    <td>Desarrollo de Sistemas Web (Frontend)</td>
+                </tr>
+                <tr>
+                    <td>19:50 - 20:30</td>
+                    <td>Ingeniería de Software</td>
+                    <td>Desarrollo de Sistemas Web (Backend)</td>
+                    <td>Ingeniería de Software</td>
+                    <td>Des. de implementación de sist. en la nube</td>
+                    <td>Desarrollo de Sistemas Web (Frontend)</td>
+                </tr>
+                <tr>
+                    <td>20:30 - 21:10</td>
+                    <td>Ingeniería de Software</td>
+                    <td>Desarrollo de Sistemas Web (Backend)</td>
+                    <td colspan="2">Des. de implementación de sist. en la nube</td>
+                    <td>Desarrollo de Sistemas Web (Backend)</td>
+                </tr>
+                <tr>
+                    <td>21:10 - 21:50</td>
+                    <td>Ingeniería de Software</td>
+                    <td>Desarrollo de Sistemas Web (Backend)</td>
+                    <td colspan="2">Des. de implementación de sist. en la nube</td>
+                    <td>Desarrollo de Sistemas Web (Backend)</td>
+                </tr>
+                <tr>
+                    <td>21:50 - 22:30</td>
+                    <td>Ingeniería de Software</td>
+                    <td>Desarrollo de Sistemas Web (Backend)</td>
+                    <td colspan="2">Des. de implementación de sist. en la nube</td>
+                    <td>Desarrollo de Sistemas Web (Backend)</td>
+                </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="seccion-registro">
+            <h2>Formulario de registro con validaciones</h2>
+            <form action="#" method="post">
+
+                <label for="reg-usuario">Nombre de usuario:</label><br>
+                <input
+                type="text"
+                id="reg-usuario"
+                name="reg-usuario"
+                placeholder="Mínimo 4 caracteres"
+                minlength="4"
+                maxlength="20"
+                required><br><br>
+
+                <label for="reg-email">Correo electrónico:</label><br>
+                <input
+                type="email"
+                id="reg-email"
+                name="reg-email"
+                placeholder="tu@correo.com"
+                required><br><br>
+
+                <label for="reg-password">Contraseña:</label><br>
+                <input
+                type="password"
+                id="reg-password"
+                name="reg-password"
+                placeholder="Mínimo 8 caracteres"
+                minlength="8"
+                required><br><br>
+
+                <label for="reg-fecha">Fecha de nacimiento:</label><br>
+                <input
+                type="date"
+                id="reg-fecha"
+                name="reg-fecha"
+                min="1900-01-01"
+                max="2010-12-31"
+                required><br><br>
+
+                <button type="submit">Registrarse</button>
+                <button type="reset">Limpiar</button>
+            </form>
         </section>
     </main>
     
