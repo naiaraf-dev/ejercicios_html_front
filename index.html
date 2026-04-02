@@ -5,7 +5,13 @@
   <title>Mis ejercicios HTML</title>
 </head>
 <body>
-    <!-- Ejercicio 9: menú de navegación interna -->
+    <!-- =============================================
+       MENÚ DE NAVEGACIÓN INTERNA
+       Agrupa los enlaces que permiten saltar
+       directamente a cada sección de la página.
+       El atributo href usa "#" seguido del id
+       de la sección destino.
+    ============================================= -->
     <nav>
         <h2>Menú de secciones</h2>
         <ul>
@@ -18,9 +24,20 @@
             <li><a href="#seccion-final">Final</a></li>
         </ul>
     </nav>
-  
+
+    <!-- =============================================
+       TÍTULO PRINCIPAL DE LA PÁGINA
+       El h1 es el encabezado más importante.
+       Solo debe haber uno por página.
+    ============================================= -->
     <h1>Bienvenidos a mi página de ejercicios</h1>
 
+    <!-- =============================================
+       SECCIÓN: ENCABEZADOS Y PÁRRAFOS
+       HTML tiene 6 niveles de encabezado (h1-h6).
+       El h1 es el más importante y el h6 el menor.
+       El id permite que el menú salte hasta acá.
+    ============================================= -->
     <h2 id="seccion-encabezados">Encabezado nivel 2</h2>
     <h3>Encabezado nivel 3</h3>
     <h4>Encabezado nivel 4</h4>
@@ -31,6 +48,14 @@
     <p>Este párrafo tiene un<br>salto de línea en el medio usando la etiqueta br.</p>
     <p>Este párrafo contiene una palabra <span style="color: red; font-weight: bold;">destacada</span> con estilo inline usando span.</p>
 
+    <!-- =============================================
+       SECCIÓN: VÍNCULOS
+       Los enlaces se crean con la etiqueta a.
+       - href define el destino del enlace.
+       - target="_blank" abre el enlace en una pestaña nueva.
+       - mailto: abre el cliente de correo del usuario.
+       - "#id" navega a una sección dentro de la misma página.
+    ============================================= -->
     <h2 id="seccion-vinculos">Vínculos</h2>
     <ul>
         <li><a href="https://www.wikipedia.org" target="_blank">Visitar Wikipedia</a></li>
@@ -38,6 +63,15 @@
         <li><a href="#seccion-final">Ir a la sección final de esta página</a></li>
     </ul>
 
+    <!-- =============================================
+       SECCIÓN: IMÁGENES
+       La etiqueta img inserta imágenes.
+       - src: ruta o URL de la imagen.
+       - alt: texto alternativo.
+       - width / height: dimensiones en píxeles.
+       La primera imagen viene de internet,
+       la segunda desde una carpeta local del proyecto.
+    ============================================= -->
     <h2 id="seccion-imagenes">Imágenes</h2>
     <img
     src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTML5_Badge.svg/240px-HTML5_Badge.svg.png"
@@ -54,6 +88,15 @@
 
     <p>Imagen local: guardada en la carpeta <code>imgs/</code> del proyecto.</p>
 
+    <!-- =============================================
+       SECCIÓN: LISTAS
+       HTML tiene tres tipos de listas:
+       - ul (unordered list): lista con viñetas, sin orden específico.
+       - ol (ordered list): lista numerada, con orden.
+       - dl (definition list): lista de términos y sus definiciones.
+       Cada ítem de ul y ol usa la etiqueta li.
+       En dl se usa dt para el término y dd para la definición.
+    ============================================= -->
     <h2 id="seccion-listas">Listas</h2>
 
     <h3>Lista desordenada</h3>
@@ -78,6 +121,15 @@
     <dd>Lenguaje de estilos para dar diseño a las páginas web.</dd>
     </dl>
 
+    <!-- =============================================
+       SECCIÓN: TABLA CON COMBINACIÓN DE CELDAS
+       Las tablas se estructuran con:
+       - thead: encabezado de la tabla.
+       - tbody: cuerpo con los datos.
+       - tr: fila, th: celda de encabezado, td: celda de dato.
+       colspan="n" hace que una celda ocupe n columnas.
+       rowspan="n" hace que una celda ocupe n filas.
+    ============================================= -->
     <h2 id="seccion-tabla">Tabla con combinación de celdas</h2>
     <table border="1" cellpadding="8">
     <thead>
@@ -107,6 +159,15 @@
     </tbody>
     </table>
 
+    <!-- =============================================
+       SECCIÓN: IFRAME CON MAPA
+       iframe incrusta contenido externo dentro de la página.
+       - name: nombre del iframe, usado como destino de los enlaces.
+       - src: URL del contenido inicial a mostrar.
+       Los enlaces de la lista usan target="mapa" para que
+       al hacer clic, el nuevo mapa cargue dentro del iframe
+       en lugar de abrir una pestaña nueva.
+    ============================================= -->
     <h2 id="seccion-iframe">Iframe con mapa</h2>
 
     <p>Seleccioná un lugar para verlo en el mapa:</p>
@@ -124,6 +185,13 @@
     style="border: 1px solid #ccc;">
     </iframe>
 
+    <!-- =============================================
+       SECCIÓN FINAL
+       Esta sección sirve como destino del enlace
+       interno del menú y del enlace dentro de vínculos.
+       Su id es lo que permite que "#seccion-final"
+       funcione como ancla de navegación.
+    ============================================= -->
     <h2 id="seccion-final">Sección Final</h2>
     <p>Llegaste a la sección final usando un enlace interno.</p>
 
