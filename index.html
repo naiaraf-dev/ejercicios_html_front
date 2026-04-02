@@ -5,13 +5,11 @@
   <title>Mis ejercicios HTML</title>
 </head>
 <body>
-    <!-- =============================================
-       MENÚ DE NAVEGACIÓN INTERNA
-       Agrupa los enlaces que permiten saltar
-       directamente a cada sección de la página.
-       El atributo href usa "#" seguido del id
-       de la sección destino.
-    ============================================= -->
+    <header>
+        <h1>Bienvenidos a mi página de ejercicios</h1>
+        <p>Una página que reúne todos los ejercicios del curso de HTML.</p>
+    </header>
+
     <nav>
         <h2>Menú de secciones</h2>
         <ul>
@@ -21,243 +19,189 @@
             <li><a href="#seccion-listas">Listas</a></li>
             <li><a href="#seccion-tabla">Tabla</a></li>
             <li><a href="#seccion-iframe">Mapa</a></li>
-            <li><a href="#seccion-form-basico">Formulario Básico</a></li>
-            <li><a href="#seccion-form-completo">Formulario Completo</a></li>
+            <li><a href="#seccion-formularios">Formularios</a></li>
             <li><a href="#seccion-final">Final</a></li>
         </ul>
     </nav>
 
-    <!-- =============================================
-       TÍTULO PRINCIPAL DE LA PÁGINA
-       El h1 es el encabezado más importante.
-       Solo debe haber uno por página.
-    ============================================= -->
-    <h1>Bienvenidos a mi página de ejercicios</h1>
+    <main>
 
-    <!-- =============================================
-       SECCIÓN: ENCABEZADOS Y PÁRRAFOS
-       HTML tiene 6 niveles de encabezado (h1-h6).
-       El h1 es el más importante y el h6 el menor.
-       El id permite que el menú salte hasta acá.
-    ============================================= -->
-    <h2 id="seccion-encabezados">Encabezado nivel 2</h2>
-    <h3>Encabezado nivel 3</h3>
-    <h4>Encabezado nivel 4</h4>
-    <h5>Encabezado nivel 5</h5>
-    <h6>Encabezado nivel 6</h6>
+        <section id="seccion-encabezados">
+            <h2>Encabezados y párrafos</h2>
+            <h3>Encabezado nivel 3</h3>
+            <h4>Encabezado nivel 4</h4>
+            <h5>Encabezado nivel 5</h5>
+            <h6>Encabezado nivel 6</h6>
 
-    <p>Este es un párrafo normal con información general sobre la página.</p>
-    <p>Este párrafo tiene un<br>salto de línea en el medio usando la etiqueta br.</p>
-    <p>Este párrafo contiene una palabra <span style="color: red; font-weight: bold;">destacada</span> con estilo inline usando span.</p>
+            <p>Este es un párrafo normal con información general sobre la página.</p>
+            <p>Este párrafo tiene un<br>salto de línea en el medio usando la etiqueta br.</p>
+            <p>Este párrafo contiene una palabra <span style="color: red; font-weight: bold;">destacada</span> con estilo inline usando span.</p>
+        </section>
 
-    <!-- =============================================
-       SECCIÓN: VÍNCULOS
-       Los enlaces se crean con la etiqueta a.
-       - href define el destino del enlace.
-       - target="_blank" abre el enlace en una pestaña nueva.
-       - mailto: abre el cliente de correo del usuario.
-       - "#id" navega a una sección dentro de la misma página.
-    ============================================= -->
-    <h2 id="seccion-vinculos">Vínculos</h2>
-    <ul>
-        <li><a href="https://www.wikipedia.org" target="_blank">Visitar Wikipedia</a></li>
-        <li><a href="mailto:ejemplo@correo.com">Enviar un correo</a></li>
-        <li><a href="#seccion-final">Ir a la sección final de esta página</a></li>
-    </ul>
+        <section id="seccion-vinculos">
+            <h2>Vínculos</h2>
+            <ul>
+                <li><a href="https://www.wikipedia.org" target="_blank">Visitar Wikipedia</a></li>
+                <li><a href="mailto:ejemplo@correo.com">Enviar un correo</a></li>
+                <li><a href="#seccion-final">Ir a la sección final</a></li>
+            </ul>
+        </section>
 
-    <!-- =============================================
-       SECCIÓN: IMÁGENES
-       La etiqueta img inserta imágenes.
-       - src: ruta o URL de la imagen.
-       - alt: texto alternativo.
-       - width / height: dimensiones en píxeles.
-       La primera imagen viene de internet,
-       la segunda desde una carpeta local del proyecto.
-    ============================================= -->
-    <h2 id="seccion-imagenes">Imágenes</h2>
-    <img
-    src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTML5_Badge.svg/240px-HTML5_Badge.svg.png"
-    alt="Logo de HTML5"
-    width="150"
-    height="150">
+        <section id="seccion-imagenes">
+            <h2>Imágenes</h2>
+            <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTML5_Badge.svg/240px-HTML5_Badge.svg.png"
+            alt="Logo de HTML5"
+            width="150"
+            height="150">
 
-    <p>Imagen desde internet: logo oficial de HTML5.</p>
+            <p>Imagen desde internet: logo oficial de HTML5.</p>
 
-    <img
-    src="imgs/carpigaucho.jpg"
-    alt="Carpincho gaucho"
-    width="300">
+            <img
+            src="imgs/carpigaucho.jpg"
+            alt="Carpincho gaucho"
+            width="300">
 
-    <p>Imagen local: guardada en la carpeta <code>imgs/</code> del proyecto.</p>
+            <p>Imagen local: guardada en la carpeta <code>imgs/</code> del proyecto.</p>
+        </section>
 
-    <!-- =============================================
-       SECCIÓN: LISTAS
-       HTML tiene tres tipos de listas:
-       - ul (unordered list): lista con viñetas, sin orden específico.
-       - ol (ordered list): lista numerada, con orden.
-       - dl (definition list): lista de términos y sus definiciones.
-       Cada ítem de ul y ol usa la etiqueta li.
-       En dl se usa dt para el término y dd para la definición.
-    ============================================= -->
-    <h2 id="seccion-listas">Listas</h2>
+        <section id="seccion-listas">
+            <h2>Listas</h2>
 
-    <h3>Lista desordenada</h3>
-    <ul>
-    <li>Manzana</li>
-    <li>Banana</li>
-    <li>Naranja</li>
-    </ul>
+            <article>
+                <h3>Lista desordenada</h3>
+                <ul>
+                <li>Manzana</li>
+                <li>Banana</li>
+                <li>Naranja</li>
+                </ul>
+            </article>
 
-    <h3>Lista ordenada</h3>
-    <ol>
-    <li>Primer paso</li>
-    <li>Segundo paso</li>
-    <li>Tercer paso</li>
-    </ol>
+            <article>
+                <h3>Lista ordenada</h3>
+                <ol>
+                <li>Primer paso</li>
+                <li>Segundo paso</li>
+                <li>Tercer paso</li>
+                </ol>
+            </article>
 
-    <h3>Lista de definición</h3>
-    <dl>
-    <dt>HTML</dt>
-    <dd>Lenguaje de marcado para crear páginas web.</dd>
-    <dt>CSS</dt>
-    <dd>Lenguaje de estilos para dar diseño a las páginas web.</dd>
-    </dl>
+            <article>
+                <h3>Lista de definición</h3>
+                <dl>
+                <dt>HTML</dt>
+                <dd>Lenguaje de marcado para páginas web.</dd>
+                <dt>CSS</dt>
+                <dd>Lenguaje de estilos para diseñar páginas web.</dd>
+                </dl>
+            </article>
+        </section>
 
-    <!-- =============================================
-       SECCIÓN: TABLA CON COMBINACIÓN DE CELDAS
-       Las tablas se estructuran con:
-       - thead: encabezado de la tabla.
-       - tbody: cuerpo con los datos.
-       - tr: fila, th: celda de encabezado, td: celda de dato.
-       colspan="n" hace que una celda ocupe n columnas.
-       rowspan="n" hace que una celda ocupe n filas.
-    ============================================= -->
-    <h2 id="seccion-tabla">Tabla con combinación de celdas</h2>
-    <table border="1" cellpadding="8">
-    <thead>
-        <tr>
-        <th colspan="3">Información de alumnos</th>
-        </tr>
-        <tr>
-        <th>Nombre</th>
-        <th>Materia</th>
-        <th>Nota</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-        <td rowspan="2">Juan Pérez</td>
-        <td>Matemáticas</td>
-        <td>8</td>
-        </tr>
-        <tr>
-        <td>Historia</td>
-        <td>9</td>
-        </tr>
-        <tr>
-        <td>María López</td>
-        <td colspan="2">Sin calificación aún</td>
-        </tr>
-    </tbody>
-    </table>
+        <section id="seccion-tabla">
+            <h2>Tabla con combinación de celdas</h2>
+            <table border="1" cellpadding="8">
+                <thead>
+                <tr>
+                    <th colspan="3">Información de alumnos</th>
+                </tr>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Materia</th>
+                    <th>Nota</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td rowspan="2">Juan Pérez</td>
+                    <td>Matemáticas</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td>Historia</td>
+                    <td>9</td>
+                </tr>
+                <tr>
+                    <td>María López</td>
+                    <td colspan="2">Sin calificación aún</td>
+                </tr>
+                </tbody>
+            </table>
+        </section>
 
-    <!-- =============================================
-       SECCIÓN: IFRAME CON MAPA
-       iframe incrusta contenido externo dentro de la página.
-       - name: nombre del iframe, usado como destino de los enlaces.
-       - src: URL del contenido inicial a mostrar.
-       Los enlaces de la lista usan target="mapa" para que
-       al hacer clic, el nuevo mapa cargue dentro del iframe
-       en lugar de abrir una pestaña nueva.
-    ============================================= -->
-    <h2 id="seccion-iframe">Iframe con mapa</h2>
+        <section id="seccion-iframe">
+            <h2>Iframe con mapa</h2>
+            <ul>
+                <li><a href="https://www.google.com/maps?q=Teatro+Colón+Buenos+Aires&output=embed" target="mapa">Teatro Colón</a></li>
+                <li><a href="https://www.google.com/maps?q=Obelisco+Buenos+Aires&output=embed" target="mapa">Obelisco</a></li>
+            </ul>
+            <iframe name="mapa" src="https://www.google.com/maps?q=Teatro+Colón+Buenos+Aires&output=embed" width="600" height="400" style="border:1px solid #ccc;"></iframe>
+        </section>
 
-    <p>Seleccioná un lugar para verlo en el mapa:</p>
-    <ul>
-    <li><a href="https://www.google.com/maps?q=Teatro+Colón+Buenos+Aires&output=embed" target="mapa">Teatro Colón</a></li>
-    <li><a href="https://www.google.com/maps?q=Obelisco+Buenos+Aires&output=embed" target="mapa">Obelisco</a></li>
-    <li><a href="https://www.google.com/maps?q=Casa+Rosada+Buenos+Aires&output=embed" target="mapa">Casa Rosada</a></li>
-    </ul>
+        <aside>
+            <h2>Errores corregidos (Ejercicio 8)</h2>
+            <ol>
+                <li>title sin cierre.</li>
+                <li>h1 cerrado como h2.</li>
+                <li>span y p sin cerrar.</li>
+                <li>alt sin comillas en img.</li>
+                <li>target="blank" sin guion bajo.</li>
+                <li>li sin cierre.</li>
+                <li>ul cerrado como ol.</li>
+                <li>tr sin cierre en table.</li>
+            </ol>
+        </aside>
 
-    <iframe
-    name="mapa"
-    src="https://www.google.com/maps?q=Teatro+Colón+Buenos+Aires&output=embed"
-    width="600"
-    height="400"
-    style="border: 1px solid #ccc;">
-    </iframe>
+        <section id="seccion-formularios">
+            <h2>Formularios</h2>
 
-    <h2 id="seccion-form-basico">Formulario Básico</h2>
-    <form action="#" method="post">
-        <div>
-        <label for="nombre">Nombre:</label><br>
-        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
-        </div>
-        <br>
-        <div>
-        <label for="apellido">Apellido:</label><br>
-        <input type="text" id="apellido" name="apellido" placeholder="Tu apellido">
-        </div>
-        <br>
-        <div>
-        <label for="email">Correo electrónico:</label><br>
-        <input type="email" id="email" name="email" placeholder="tu@correo.com">
-        </div>
-        <br>
-        <button type="submit">Enviar</button>
-        <button type="reset">Limpiar</button>
-    </form>
+            <article>
+                <h3>Formulario básico</h3>
+                <form action="#" method="post">
+                    <label for="nombre">Nombre:</label><br>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre"><br><br>
+                    <label for="apellido">Apellido:</label><br>
+                    <input type="text" id="apellido" name="apellido" placeholder="Tu apellido"><br><br>
+                    <label for="email">Correo:</label><br>
+                    <input type="email" id="email" name="email" placeholder="tu@correo.com"><br><br>
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Limpiar</button>
+                </form>
+            </article>
 
-    <!-- Ejercicio 12: formulario con distintos controles -->
-    <h2 id="seccion-form-completo">Formulario completo</h2>
-    <form action="#" method="post">
-
-        <label for="usuario">Nombre de usuario:</label><br>
-        <input type="text" id="usuario" name="usuario" placeholder="usuario123"><br><br>
-
-        <label for="password">Contraseña:</label><br>
-        <input type="password" id="password" name="password" placeholder="••••••••"><br><br>
-
-        <label for="edad">Edad:</label><br>
-        <input type="number" id="edad" name="edad" min="1" max="120"><br><br>
-
-        <p>Género:</p>
-        <input type="radio" id="masculino" name="genero" value="masculino">
-        <label for="masculino">Masculino</label>
-        <input type="radio" id="femenino" name="genero" value="femenino">
-        <label for="femenino">Femenino</label>
-        <input type="radio" id="otro" name="genero" value="otro">
-        <label for="otro">Otro</label><br><br>
-
-        <p>Intereses:</p>
-        <input type="checkbox" id="deporte" name="intereses" value="deporte">
-        <label for="deporte">Deporte</label>
-        <input type="checkbox" id="musica" name="intereses" value="musica">
-        <label for="musica">Música</label>
-        <input type="checkbox" id="tecnologia" name="intereses" value="tecnologia">
-        <label for="tecnologia">Tecnología</label><br><br>
-
-        <label for="pais">País:</label><br>
-        <select id="pais" name="pais">
-        <option value="">Seleccioná una opción</option>
-        <option value="ar">Argentina</option>
-        <option value="uy">Uruguay</option>
-        <option value="cl">Chile</option>
-        </select><br><br>
-
-        <button type="submit">Enviar</button>
-        <button type="reset">Limpiar</button>
-    </form>
-
-    <!-- =============================================
-       SECCIÓN FINAL
-       Esta sección sirve como destino del enlace
-       interno del menú y del enlace dentro de vínculos.
-       Su id es lo que permite que "#seccion-final"
-       funcione como ancla de navegación.
-    ============================================= -->
-    <h2 id="seccion-final">Sección Final</h2>
-    <p>Llegaste a la sección final usando un enlace interno.</p>
+            <article>
+                <h3>Formulario Completo</h3>
+                <form action="#" method="post">
+                    <label for="usuario">Usuario:</label><br>
+                    <input type="text" id="usuario" name="usuario"><br><br>
+                    <label for="password">Contraseña:</label><br>
+                    <input type="password" id="password" name="password"><br><br>
+                    <label for="edad">Edad:</label><br>
+                    <input type="number" id="edad" name="edad" min="1" max="120"><br><br>
+                    <p>Género:</p>
+                    <input type="radio" id="masc" name="genero" value="masculino"><label for="masc">Masculino</label>
+                    <input type="radio" id="fem" name="genero" value="femenino"><label for="fem">Femenino</label>
+                    <input type="radio" id="otro" name="genero" value="otro"><label for="otro">Otro</label><br><br>
+                    <p>Intereses:</p>
+                    <input type="checkbox" id="dep" name="intereses" value="deporte"><label for="dep">Deporte</label>
+                    <input type="checkbox" id="mus" name="intereses" value="musica"><label for="mus">Música</label>
+                    <input type="checkbox" id="tec" name="intereses" value="tecnologia"><label for="tec">Tecnología</label><br><br>
+                    <label for="pais">País:</label><br>
+                    <select id="pais" name="pais">
+                        <option value="">Seleccioná</option>
+                        <option value="ar">Argentina</option>
+                        <option value="uy">Uruguay</option>
+                        <option value="cl">Chile</option>
+                    </select><br><br>
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Limpiar</button>
+                </form>
+            </article>
+        </section>
+    </main>
+    
+    <footer id="seccion-final">
+        <p>Página creada como práctica de HTML — Ejercicios del 1 al 13.</p>
+    </footer>
 
 </body>
 </html>
