@@ -1,41 +1,131 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejemplo con errores</title> <!-- etiqueta <title> sin cerrar -->
+  <meta charset="UTF-8">
+  <title>Mis ejercicios HTML</title>
 </head>
 <body>
-    <!-- <h1> mezclado con <h2>, se debe elegir uno y cerrar con el mismo -->
-    <h1>Bienvenidos a mi página</h1>
+    <!-- Ejercicio 9: menú de navegación interna -->
+    <nav>
+        <h2>Menú de secciones</h2>
+        <ul>
+            <li><a href="#seccion-encabezados">Encabezados</a></li>
+            <li><a href="#seccion-vinculos">Vínculos</a></li>
+            <li><a href="#seccion-imagenes">Imágenes</a></li>
+            <li><a href="#seccion-listas">Listas</a></li>
+            <li><a href="#seccion-tabla">Tabla</a></li>
+            <li><a href="#seccion-iframe">Mapa</a></li>
+            <li><a href="#seccion-final">Final</a></li>
+        </ul>
+    </nav>
+  
+    <h1>Bienvenidos a mi página de ejercicios</h1>
 
-    <!-- Etiquetas <p> y <span> sin cerrar -->
-    <p>Este párrafo tiene una etiqueta <span style="color: red"> sin cerrar correctamente.</span></p>
+    <h2 id="seccion-encabezados">Encabezado nivel 2</h2>
+    <h3>Encabezado nivel 3</h3>
+    <h4>Encabezado nivel 4</h4>
+    <h5>Encabezado nivel 5</h5>
+    <h6>Encabezado nivel 6</h6>
 
-    <!-- lo que se ponga en el alt debe ir con comillas ("") -->
-    <img src="imgs/carpigaucho.jpg" alt="Logo" HTML width="200">
+    <p>Este es un párrafo normal con información general sobre la página.</p>
+    <p>Este párrafo tiene un<br>salto de línea en el medio usando la etiqueta br.</p>
+    <p>Este párrafo contiene una palabra <span style="color: red; font-weight: bold;">destacada</span> con estilo inline usando span.</p>
 
-    <!-- target="blank" debe ser target="_blank" -->
-    <a href="https://www.google.com" target="_blank">Ir a Google</a>
-
-    <!-- lista desordenada <ul> se estaba cerrando con tipo de lista ordenada <ol> -->
-    <!-- elementos dentro de la lista <li> sin cerrar -->
+    <h2 id="seccion-vinculos">Vínculos</h2>
     <ul>
-        <li>Elemento 1</li>
-        <li>Elemento 2</li>
-        <li>Elemento 3</li>
+        <li><a href="https://www.wikipedia.org" target="_blank">Visitar Wikipedia</a></li>
+        <li><a href="mailto:ejemplo@correo.com">Enviar un correo</a></li>
+        <li><a href="#seccion-final">Ir a la sección final de esta página</a></li>
     </ul>
 
-    <table>
-        <!-- <tr> sin cerrar -->
+    <h2 id="seccion-imagenes">Imágenes</h2>
+    <img
+    src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTML5_Badge.svg/240px-HTML5_Badge.svg.png"
+    alt="Logo de HTML5"
+    width="150"
+    height="150">
+
+    <p>Imagen desde internet: logo oficial de HTML5.</p>
+
+    <img
+    src="imgs/carpigaucho.jpg"
+    alt="Carpincho gaucho"
+    width="300">
+
+    <p>Imagen local: guardada en la carpeta <code>imgs/</code> del proyecto.</p>
+
+    <h2 id="seccion-listas">Listas</h2>
+
+    <h3>Lista desordenada</h3>
+    <ul>
+    <li>Manzana</li>
+    <li>Banana</li>
+    <li>Naranja</li>
+    </ul>
+
+    <h3>Lista ordenada</h3>
+    <ol>
+    <li>Primer paso</li>
+    <li>Segundo paso</li>
+    <li>Tercer paso</li>
+    </ol>
+
+    <h3>Lista de definición</h3>
+    <dl>
+    <dt>HTML</dt>
+    <dd>Lenguaje de marcado para crear páginas web.</dd>
+    <dt>CSS</dt>
+    <dd>Lenguaje de estilos para dar diseño a las páginas web.</dd>
+    </dl>
+
+    <h2 id="seccion-tabla">Tabla con combinación de celdas</h2>
+    <table border="1" cellpadding="8">
+    <thead>
         <tr>
-            <th>Nombre</th>
-            <th>Edad</th>
+        <th colspan="3">Información de alumnos</th>
         </tr>
         <tr>
-            <td>Juan</td>
-            <td>30</td>
+        <th>Nombre</th>
+        <th>Materia</th>
+        <th>Nota</th>
         </tr>
+    </thead>
+    <tbody>
+        <tr>
+        <td rowspan="2">Juan Pérez</td>
+        <td>Matemáticas</td>
+        <td>8</td>
+        </tr>
+        <tr>
+        <td>Historia</td>
+        <td>9</td>
+        </tr>
+        <tr>
+        <td>María López</td>
+        <td colspan="2">Sin calificación aún</td>
+        </tr>
+    </tbody>
     </table>
+
+    <h2 id="seccion-iframe">Iframe con mapa</h2>
+
+    <p>Seleccioná un lugar para verlo en el mapa:</p>
+    <ul>
+    <li><a href="https://www.google.com/maps?q=Teatro+Colón+Buenos+Aires&output=embed" target="mapa">Teatro Colón</a></li>
+    <li><a href="https://www.google.com/maps?q=Obelisco+Buenos+Aires&output=embed" target="mapa">Obelisco</a></li>
+    <li><a href="https://www.google.com/maps?q=Casa+Rosada+Buenos+Aires&output=embed" target="mapa">Casa Rosada</a></li>
+    </ul>
+
+    <iframe
+    name="mapa"
+    src="https://www.google.com/maps?q=Teatro+Colón+Buenos+Aires&output=embed"
+    width="600"
+    height="400"
+    style="border: 1px solid #ccc;">
+    </iframe>
+
+    <h2 id="seccion-final">Sección Final</h2>
+    <p>Llegaste a la sección final usando un enlace interno.</p>
+
 </body>
 </html>
